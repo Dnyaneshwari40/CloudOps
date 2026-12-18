@@ -1,7 +1,22 @@
+
+# Dependencies
 node_modules/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# Build and test outputs
 dist/
 coverage/
+
+# Logs
 *.log
+
+# Code0 internal development metadata
+.code0/
+
+# Operating system files
+.DS_Store
+Thumbs.db
